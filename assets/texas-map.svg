@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 112" role="img" aria-labelledby="txt" class="texas-map"><title id="txt">Schematic map of Texas, USA. Site location not disclosed.</title>
+<defs><pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="4" stroke="#1FDB7A" stroke-width=".6" opacity=".55"/></pattern></defs>
+<g transform="translate(8 4)">
+<path d="M27.5,0 L50.4,0 L50.4,17.8 L93,27 L96,27 L96,51 L99,61 L97.7,63.5 L88.5,70 L77,76.6 L71.7,84 L72.5,98 L70,99.5 L63,96 L57,94 L54,84 L47,75.7 L40,62.6 L32,62.6 L26.7,70 L21.4,67 L16,64.5 L13,55 L7.6,51 L0.8,44 L0,43 L27,42 L27.5,0 Z" fill="url(#hatch)" stroke="#C6CDD1" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="58" y="52" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="6.5" fill="#EEF3EF" text-anchor="middle" letter-spacing=".5">TEXAS</text>
+<text x="58" y="60" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="4.2" fill="#A9B8B0" text-anchor="middle">USA</text>
+</g>
+</svg>

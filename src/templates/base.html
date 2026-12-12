@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-root="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="claude:search" content="Private demonstration website for Aeternis Energy Capital, a power infrastructure investment and asset management company. Pages: home with the Texas Power project preview, projects, investment and asset management, financial innovation research, research and insights, about, contact with a demo request form, professional standards and regulatory disclosures. Eleven languages with a language menu. Not a public site.">
+<meta name="description" content="{{DESC}}">
+{{ROBOTS}}
+{{CANONICAL}}
+<link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/config.js"></script>
+<script src="js/site.js" defer></script>
+</head>
+<body data-page="{{PAGE}}">
+<a class="skip" href="#main" i18n="skip"></a>
+<div class="demo-banner" role="note" data-preview-only><div class="wrap"><span class="dot" aria-hidden="true"></span><span i18n="demoBanner"></span></div></div>
+<header class="header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Aeternis Energy Capital — Home">
+      <img class="mark" src="assets/logo-mark.svg" alt="" width="40" height="40">
+      <span class="word"><span i18n="brand.name"></span><small i18n="brand.cn"></small></span>
+    </a>
+    <nav class="nav" data-nav aria-label="Main">
+      <ul>
+        <li><a href="index.html" data-nav-key="home" i18n="nav.home"></a></li>
+        <li><a href="projects.html" data-nav-key="projects" i18n="nav.projects"></a></li>
+        <li><a href="investment.html" data-nav-key="inv" i18n="nav.investment"></a></li>
+        <li><a href="innovation.html" data-nav-key="fin" i18n="nav.innovation"></a></li>
+        <li><a href="research.html" data-nav-key="res" i18n="nav.research"></a></li>
+        <li><a href="about.html" data-nav-key="about" i18n="nav.about"></a></li>
+        <li><a href="contact.html" data-nav-key="contact" i18n="nav.contact"></a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <div class="lang" data-lang-menu>
+        <button type="button" class="btn-icon" data-lang-toggle aria-haspopup="menu" aria-expanded="false" i18n-attr="aria-label:lang.label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>
+          <span class="native" data-lang-current>English</span>
+        </button>
+        <ul class="lang-list" data-lang-list role="menu" i18n-attr="aria-label:lang.label"></ul>
+      </div>
+      <button type="button" class="btn-icon nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="main-nav" i18n-attr="aria-label:nav.menu">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+{{BODY}}
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html"><img class="mark" src="assets/logo-mark-dark.svg" alt="" width="40" height="40"><span class="word"><span i18n="brand.name"></span><small i18n="brand.cn"></small></span></a>
+        <p class="mono" i18n="brand.tagline"></p>
+      </div>
+      <div>
+        <h4 i18n="footer.site"></h4>
+        <ul>
+          <li><a href="projects.html" i18n="nav.projects"></a></li>
+          <li><a href="investment.html" i18n="nav.investment"></a></li>
+          <li><a href="innovation.html" i18n="nav.innovation"></a></li>
+          <li><a href="research.html" i18n="nav.research"></a></li>
+          <li><a href="about.html" i18n="nav.about"></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 i18n="footer.legal"></h4>
+        <ul>
+          <li><a href="standards.html" i18n="footer.standards"></a></li>
+          <li><a href="disclosures.html" i18n="footer.disclosures"></a></li>
+          <li><a href="privacy.html" i18n="footer.privacy"></a></li>
+          <li><a href="terms.html" i18n="footer.terms"></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 i18n="footer.contact"></h4>
+        <div class="wa">
+          <span class="label" i18n="footer.whatsapp"></span>
+          <span class="tbc" data-whatsapp="text"></span>
+          <span class="mono" i18n="footer.whatsappNote"></span>
+        </div>
+        <p style="margin-top:1rem"><a href="contact.html" i18n="cta.contact"></a></p>
+      </div>
+    </div>
+    <div class="legal">
+      <p i18n="footer.demo" data-preview-only></p>
+      <p i18n="footer.live" data-production-only></p>
+      <p i18n="footer.copyright"></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,44 @@
+page: contact
+file: contact.html
+---
+<section class="page-head"><div class="wrap">
+  <p class="eyebrow" i18n="nav.contact"></p>
+  <h1 i18n="contact.title"></h1>
+  <p class="lead" i18n="contact.intro" data-preview-only></p>
+  <p class="lead" i18n="contact.introLive" data-production-only></p>
+</div></section>
+<section class="section warm" aria-label="Contact details"><div class="wrap grid-3">
+  <div class="item"><h3 i18n="contact.wa.t"></h3><p class="mono" style="color:var(--green-ink);font-size:.9rem" data-whatsapp="text"></p><p i18n="contact.wa.use"></p><a class="btn btn-outline" data-whatsapp="link" aria-disabled="true"></a></div>
+  <div class="item"><h3 i18n="contact.email.t"></h3><p data-email></p></div>
+  <div class="item"><h3 i18n="contact.office.t"></h3><p data-office></p></div>
+</div></section>
+<section class="section" id="request" aria-labelledby="req-title" data-preview-only><div class="wrap grid-4-8">
+  <div><h2 id="req-title" style="font-size:1.4rem" i18n="contact.form.t"></h2><p class="note caution" i18n="contact.form.demo"></p></div>
+  <form class="form" data-demo-form novalidate>
+    <fieldset class="fieldset">
+      <legend i18n="contact.form.step1"></legend>
+      <div class="roles">
+        <label><input type="radio" name="role" value="investor" checked><strong i18n="contact.form.role.investor"></strong><span i18n="contact.form.role.investorDesc"></span></label>
+        <label><input type="radio" name="role" value="owner"><strong i18n="contact.form.role.owner"></strong><span i18n="contact.form.role.ownerDesc"></span></label>
+        <label><input type="radio" name="role" value="other"><strong i18n="contact.form.role.other"></strong><span i18n="contact.form.role.otherDesc"></span></label>
+      </div>
+    </fieldset>
+    <fieldset class="fieldset">
+      <legend i18n="contact.form.step2"></legend>
+      <div class="field"><label for="f-name" i18n="contact.form.name"></label><input id="f-name" name="name" type="text" autocomplete="off"></div>
+      <div class="field"><label for="f-org" i18n="contact.form.org"></label><input id="f-org" name="org" type="text" autocomplete="off"></div>
+      <div class="field"><label for="f-email" i18n="contact.form.email"></label><input id="f-email" name="email" type="email" autocomplete="off"></div>
+      <div class="field"><label for="f-purpose" i18n="contact.form.purpose"></label>
+        <select id="f-purpose" name="purpose">
+          <option value="materials" i18n="contact.form.purpose.1"></option>
+          <option value="info" i18n="contact.form.purpose.2"></option>
+          <option value="project" i18n="contact.form.purpose.3"></option>
+          <option value="media" i18n="contact.form.purpose.4"></option>
+        </select></div>
+      <p class="mono" i18n="contact.form.nda"></p>
+      <p class="mono" i18n="contact.form.noCollect"></p>
+    </fieldset>
+    <button type="submit" class="btn btn-outline" i18n="contact.form.button"></button>
+    <div class="form-result" data-demo-result role="status" tabindex="-1" hidden><span i18n="contact.form.result"></span></div>
+  </form>
+</div></section>

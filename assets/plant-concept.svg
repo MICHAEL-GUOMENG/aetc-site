@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="plt" class="plant"><title id="plt">Concept line illustration of a gas-fired generating facility: gas turbine hall, heat recovery steam generators with stacks, transformer yard and transmission tower. Not a photograph.</title>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity=".06" stroke-width="1"/></pattern></defs>
+<rect width="960" height="560" fill="url(#grid)"/>
+<g fill="none" stroke="#C6CDD1" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round">
+<line x1="20" y1="430" x2="940" y2="430" stroke-width="1.8"/>
+<line x1="20" y1="444" x2="940" y2="444" stroke-opacity=".4"/>
+<line x1="20" y1="400" x2="150" y2="400"/><line x1="20" y1="392" x2="150" y2="392"/>
+<rect x="70" y="368" width="40" height="32" /><circle cx="90" cy="396" r="9"/><line x1="90" y1="368" x2="90" y2="358"/><line x1="78" y1="358" x2="102" y2="358"/>
+<rect x="150" y="300" width="70" height="130"/><g stroke-opacity=".6"><line x1="150" y1="314" x2="220" y2="314"/><line x1="150" y1="328" x2="220" y2="328"/><line x1="150" y1="342" x2="220" y2="342"/><line x1="150" y1="356" x2="220" y2="356"/><line x1="150" y1="370" x2="220" y2="370"/><line x1="150" y1="384" x2="220" y2="384"/><line x1="150" y1="398" x2="220" y2="398"/><line x1="150" y1="412" x2="220" y2="412"/></g>
+<rect x="165" y="260" width="40" height="40"/>
+<rect x="220" y="310" width="230" height="120"/>
+<path d="M220,310 L260,280 L300,310 L340,280 L380,310 L420,280 L450,310"/>
+<g stroke-opacity=".6"><rect x="235" y="335" width="26" height="40"/><rect x="280" y="335" width="26" height="40"/><rect x="325" y="335" width="26" height="40"/><rect x="370" y="335" width="26" height="40"/></g>
+<rect x="240" y="392" width="60" height="38"/>
+<rect x="470" y="220" width="90" height="210"/>
+<g stroke-opacity=".55"><line x1="470" y1="250" x2="560" y2="250"/><line x1="470" y1="280" x2="560" y2="280"/><line x1="470" y1="310" x2="560" y2="310"/><line x1="470" y1="340" x2="560" y2="340"/><line x1="470" y1="370" x2="560" y2="370"/><line x1="470" y1="400" x2="560" y2="400"/></g>
+<path d="M560,230 L582,230 L582,430"/><line x1="570" y1="230" x2="570" y2="430" stroke-opacity=".5"/>
+<path d="M500,220 L504,40 L526,40 L530,220"/><line x1="500" y1="40" x2="530" y2="40"/><line x1="503" y1="130" x2="527" y2="130" stroke-opacity=".5"/>
+<rect x="590" y="220" width="90" height="210"/>
+<g stroke-opacity=".55"><line x1="590" y1="250" x2="680" y2="250"/><line x1="590" y1="280" x2="680" y2="280"/><line x1="590" y1="310" x2="680" y2="310"/><line x1="590" y1="340" x2="680" y2="340"/><line x1="590" y1="370" x2="680" y2="370"/><line x1="590" y1="400" x2="680" y2="400"/></g>
+<path d="M680,230 L702,230 L702,430"/><line x1="690" y1="230" x2="690" y2="430" stroke-opacity=".5"/>
+<path d="M620,220 L624,40 L646,40 L650,220"/><line x1="620" y1="40" x2="650" y2="40"/><line x1="623" y1="130" x2="647" y2="130" stroke-opacity=".5"/>
+<rect x="710" y="330" width="110" height="100"/><rect x="725" y="310" width="80" height="20"/>
+<circle cx="735" cy="300" r="8" stroke-opacity=".7"/>
+<circle cx="763" cy="300" r="8" stroke-opacity=".7"/>
+<circle cx="791" cy="300" r="8" stroke-opacity=".7"/>
+<rect x="830" y="374" width="28" height="56"/><g stroke-opacity=".6"><line x1="830" y1="384" x2="858" y2="384"/><line x1="830" y1="394" x2="858" y2="394"/><line x1="830" y1="404" x2="858" y2="404"/><line x1="830" y1="414" x2="858" y2="414"/><line x1="830" y1="424" x2="858" y2="424"/></g><line x1="{x+8}" y1="{gy-56}" x2="{x+8}" y2="{gy-76}"/><line x1="{x+20}" y1="{gy-56}" x2="{x+20}" y2="{gy-76}"/>
+<rect x="870" y="374" width="28" height="56"/><g stroke-opacity=".6"><line x1="870" y1="384" x2="898" y2="384"/><line x1="870" y1="394" x2="898" y2="394"/><line x1="870" y1="404" x2="898" y2="404"/><line x1="870" y1="414" x2="898" y2="414"/><line x1="870" y1="424" x2="898" y2="424"/></g><line x1="{x+8}" y1="{gy-56}" x2="{x+8}" y2="{gy-76}"/><line x1="{x+20}" y1="{gy-56}" x2="{x+20}" y2="{gy-76}"/>
+<rect x="910" y="374" width="28" height="56"/><g stroke-opacity=".6"><line x1="910" y1="384" x2="938" y2="384"/><line x1="910" y1="394" x2="938" y2="394"/><line x1="910" y1="404" x2="938" y2="404"/><line x1="910" y1="414" x2="938" y2="414"/><line x1="910" y1="424" x2="938" y2="424"/></g><line x1="{x+8}" y1="{gy-56}" x2="{x+8}" y2="{gy-76}"/><line x1="{x+20}" y1="{gy-56}" x2="{x+20}" y2="{gy-76}"/>
+<path d="M875,430 L897,130 L913,130 L935,430"/>
+<line x1="878" y1="390" x2="932" y2="390" stroke-opacity=".7"/><line x1="878" y1="390" x2="930" y2="350" stroke-opacity=".35"/>
+<line x1="881" y1="350" x2="929" y2="350" stroke-opacity=".7"/><line x1="881" y1="350" x2="927" y2="310" stroke-opacity=".35"/>
+<line x1="884" y1="310" x2="926" y2="310" stroke-opacity=".7"/><line x1="884" y1="310" x2="924" y2="270" stroke-opacity=".35"/>
+<line x1="887" y1="270" x2="923" y2="270" stroke-opacity=".7"/><line x1="887" y1="270" x2="921" y2="230" stroke-opacity=".35"/>
+<line x1="890" y1="230" x2="920" y2="230" stroke-opacity=".7"/><line x1="890" y1="230" x2="918" y2="190" stroke-opacity=".35"/>
+<line x1="893" y1="190" x2="917" y2="190" stroke-opacity=".7"/><line x1="893" y1="190" x2="915" y2="150" stroke-opacity=".35"/>
+<line x1="896" y1="150" x2="914" y2="150" stroke-opacity=".7"/><line x1="896" y1="150" x2="912" y2="110" stroke-opacity=".35"/>
+<line x1="845" y1="200" x2="965" y2="200"/><line x1="845" y1="200" x2="845" y2="214" stroke-opacity=".8"/><line x1="965" y1="200" x2="965" y2="214" stroke-opacity=".8"/>
+<line x1="855" y1="160" x2="955" y2="160"/><line x1="855" y1="160" x2="855" y2="174" stroke-opacity=".8"/><line x1="955" y1="160" x2="955" y2="174" stroke-opacity=".8"/>
+<line x1="869" y1="120" x2="941" y2="120"/><line x1="869" y1="120" x2="869" y2="134" stroke-opacity=".8"/><line x1="941" y1="120" x2="941" y2="134" stroke-opacity=".8"/>
+<path d="M965,214 Q960,230 960,225" stroke-opacity=".6"/><path d="M955,174 Q960,190 960,185" stroke-opacity=".6"/>
+<g stroke-opacity=".7"><line x1="150" y1="470" x2="820" y2="470"/><line x1="150" y1="464" x2="150" y2="476"/><line x1="820" y1="464" x2="820" y2="476"/></g>
+</g>
+<text x="150" y="492" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#A9B8B0" text-anchor="start" letter-spacing=".4">GAS TURBINE HALL · HRSG × 2 · STEAM TURBINE · GSU TRANSFORMERS</text>
+<text x="905" y="492" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#A9B8B0" text-anchor="middle" letter-spacing=".4">345 kV</text>
+<text x="20" y="380" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#A9B8B0" text-anchor="start" letter-spacing=".4">GAS SUPPLY</text>
+<text x="515" y="30" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#A9B8B0" text-anchor="middle" letter-spacing=".4">STACK</text>
+<text x="635" y="30" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#A9B8B0" text-anchor="middle" letter-spacing=".4">STACK</text>
+<text x="940" y="34" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#A9B8B0" text-anchor="end" letter-spacing=".4">CONCEPT · NOT TO SCALE</text>
+<text x="20" y="34" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" fill="#A9B8B0" text-anchor="start" letter-spacing=".4">FIG. 01 · GAS-FIRED GENERATING FACILITY (ILLUSTRATIVE)</text>
+</svg>
