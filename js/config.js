@@ -17,7 +17,7 @@ window.AETC_CONFIG = {
      whatsapp: international format without spaces, e.g. "+85212345678".
      The wa.me link is generated from this one value. */
   contact: {
-    whatsapp: null,
+    whatsapp: "+66811100566",
     email: null,
     office: "Unit A, 5th Floor, Po Wah Commercial Center, 226 Hennessy Road, Wan Chai, Hong Kong"
   },
